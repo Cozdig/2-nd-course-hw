@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>DOM задания</title>
+</head>
+<body>
+
+  <!-- 1 -->
+  <h1 id="title1">Заголовок для скрытия</h1>
+  <button id="btn1">Скрыть</button>
+
+  <!-- 2 -->
+  <p id="text2">Абзац для изменения цвета</p>
+  <button id="btn2">Изменить цвет</button>
+
+  <!-- 3 -->
+  <h1 id="title3">Старый текст</h1>
+  <button id="btn3">Изменить текст</button>
+
+  <!-- 4 -->
+  <div class="description-4">Элемент 1</div>
+  <div class="description-4">Элемент 2</div>
+  <div class="description-4">Элемент 3</div>
+
+  <!-- 5 -->
+  <p class="description-5">Первый description</p>
+  <p>Обычный абзац</p>
+  <p class="description-5">Второй description</p>
+
+  <!-- 6 -->
+  <button id="btn6">Добавить элемент</button>
+
+  <!-- 7 -->
+  <p class="description-7">Абзац 1 (description)</p>
+  <p class="description-7">Абзац 2 (description)</p>
+  <button id="btn7">Удалить элемент</button>
+
+  <script>
+    // 1
+    const title1 = document.querySelector('#title1');
+    const btn1 = document.querySelector('#btn1');
+    let isHidden = false;
+
+    btn1.addEventListener('click', () => {
+      if (isHidden) {
+        title1.style.display = '';
+        btn1.textContent = 'Скрыть';
+      } else {
+        title1.style.display = 'none';
+        btn1.textContent = 'Показать';
+      }
+      isHidden = !isHidden;
+    });
+
+    // 2
+    const text2 = document.querySelector('#text2');
+    const btn2 = document.querySelector('#btn2');
+
+    btn2.addEventListener('click', () => {
+      text2.style.color = 'blue';
+    });
+
+    // 3
+    const title3 = document.querySelector('#title3');
+    const btn3 = document.querySelector('#btn3');
+
+    btn3.addEventListener('click', () => {
+      title3.textContent = 'Привет, мир!';
+    });
+
+    // 4
+    const descriptions4 = document.querySelectorAll('.description-4');
+    descriptions4.forEach(el => {
+      el.textContent = 'Измененный текст';
+    });
+
+    // 5
+    const descriptions5 = document.querySelectorAll('.description-5');
+    descriptions5.forEach(el => {
+      el.textContent = 'Новый текст';
+    });
+
+    // 6
+    const btn6 = document.querySelector('#btn6');
+
+    btn6.addEventListener('click', () => {
+      const newParagraph = document.createElement('p');
+      newParagraph.textContent = 'Новый абзац';
+      document.body.appendChild(newParagraph);
+    });
+
+    // 7
+    const btn7 = document.querySelector('#btn7');
+
+    btn7.addEventListener('click', () => {
+      const firstDescription = document.querySelector('.description-7');
+      if (firstDescription) {
+        firstDescription.remove();
+      }
+    });
+  </script>
+</body>
+</html>
