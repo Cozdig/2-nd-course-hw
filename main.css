@@ -112,7 +112,7 @@ img {
   display: none;
 }
 
-.about-games {
+.aboutgames {
   position: relative;
   background-color: var(--color-dark);
   color: var(--color-white);
@@ -120,14 +120,14 @@ img {
   overflow: hidden;
 }
 
-.about-games__container {
+.aboutgames__container {
   max-width: var(--container-width);
   margin: 0 auto;
   padding: 0 20px;
   position: relative;
 }
 
-.about-games__stars-left {
+.aboutgames__stars-left {
   position: absolute;
   top: 0;
   left: 0;
@@ -137,20 +137,20 @@ img {
   z-index: 1;
 }
 
-.about-games__star--left-top {
+.aboutgames__star--left-top {
   position: absolute;
   left: -50px;
   top: 510px;
 }
 
-.about-games__star--left-bottom {
+.aboutgames__star--left-bottom {
   position: absolute;
   left: -80px;
   top: 570px;
   transform: rotate(-15deg);
 }
 
-.about-games__decor-burst {
+.aboutgames__decor-burst {
   position: absolute;
   right: -240px;
   top: 140px;
@@ -159,12 +159,12 @@ img {
   opacity: 0.85;
 }
 
-.about-games__burst-image {
+.aboutgames__burst-image {
   width: 684px;
   height: auto;
 }
 
-.about-games__stars-bottom-right {
+.aboutgames__stars-bottom-right {
   position: absolute;
   right: -50px;
   bottom: 80px;
@@ -174,26 +174,26 @@ img {
   pointer-events: none;
 }
 
-.about-games__star--br-small {
+.aboutgames__star--br-small {
   position: absolute;
   right: 42px;
   bottom: 42px;
 }
 
-.about-games__star--br-large {
+.aboutgames__star--br-large {
   position: absolute;
   right: 0;
   bottom: 0;
   transform: rotate(15deg);
 }
 
-.about-games__header {
+.aboutgames__header {
   position: relative;
   z-index: 2;
   margin-bottom: 72px;
 }
 
-.about-games__title {
+.aboutgames__title {
   font-size: 48px;
   font-weight: 700;
   color: var(--color-white);
@@ -201,14 +201,14 @@ img {
   margin-bottom: 24px;
 }
 
-.about-games__description {
+.aboutgames__description {
   font-size: 24px;
   font-weight: 400;
   color: var(--color-white);
   line-height: 1.35;
 }
 
-.about-games__grid {
+.aboutgames__grid {
   position: relative;
   z-index: 2;
   display: grid;
@@ -433,24 +433,24 @@ img {
   }
 
   .hero__container,
-  .about-games__container,
+  .aboutgames__container,
   .minigames__container {
     padding: 0 24px;
   }
 
-  .about-games__grid {
+  .aboutgames__grid {
     grid-template-columns: repeat(2, minmax(280px, 378px));
     justify-content: center;
     gap: 28px;
   }
 
-  .about-games__decor-burst {
+  .aboutgames__decor-burst {
     right: -320px;
     opacity: 0.35;
   }
 
-  .about-games__stars-left,
-  .about-games__stars-bottom-right,
+  .aboutgames__stars-left,
+  .aboutgames__stars-bottom-right,
   .minigames__decor-bottom {
     display: none;
   }
@@ -510,7 +510,7 @@ img {
     display: inline-flex;
   }
 
-  .about-games {
+  .aboutgames {
     display: none;
   }
 

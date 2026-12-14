@@ -22,39 +22,39 @@
           Если готов, нажимай «Поехали!» и&nbsp;приступай.
         </p>
 
-        <a href="#about-games" class="hero__button hero__button--desktop">Поехали!</a>
+        <a href="#aboutgames" class="hero__button hero__button--desktop">Поехали!</a>
         <a href="#minigames" class="hero__button hero__button--mobile">Поехали!</a>
       </div>
     </div>
   </header>
 
     <main>
-    <section class="about-games" id="about-games">
-      <div class="about-games__container">
-                <div class="about-games__stars-left" aria-hidden="true">
-          <img src="./img/star-outline-lime.svg" alt="" class="about-games__star about-games__star--left-top" width="28" height="28">
-          <img src="./img/star-outline-lime.svg" alt="" class="about-games__star about-games__star--left-bottom" width="46" height="46">
+    <section class="aboutgames" id="aboutgames">
+      <div class="aboutgames__container">
+                <div class="aboutgames__stars-left" aria-hidden="true">
+          <img src="./img/star-outline-lime.svg" alt="" class="aboutgames__star aboutgames__star--left-top" width="28" height="28">
+          <img src="./img/star-outline-lime.svg" alt="" class="aboutgames__star aboutgames__star--left-bottom" width="46" height="46">
         </div>
 
-                <div class="about-games__decor-burst" aria-hidden="true">
-          <img src="./img/star-burst-games.svg" alt="" class="about-games__burst-image" width="684" height="668">
+                <div class="aboutgames__decor-burst" aria-hidden="true">
+          <img src="./img/star-burst-games.svg" alt="" class="aboutgames__burst-image" width="684" height="668">
         </div>
 
-                <div class="about-games__stars-bottom-right" aria-hidden="true">
-          <img src="./img/star-outline-lime.svg" alt="" class="about-games__star about-games__star--br-small" width="26" height="26">
-          <img src="./img/star-outline-lime.svg" alt="" class="about-games__star about-games__star--br-large" width="46" height="46">
+                <div class="aboutgames__stars-bottom-right" aria-hidden="true">
+          <img src="./img/star-outline-lime.svg" alt="" class="aboutgames__star aboutgames__star--br-small" width="26" height="26">
+          <img src="./img/star-outline-lime.svg" alt="" class="aboutgames__star aboutgames__star--br-large" width="46" height="46">
         </div>
 
-                <header class="about-games__header">
-          <h2 class="about-games__title">Об играх</h2>
-          <p class="about-games__description">
+                <header class="aboutgames__header">
+          <h2 class="aboutgames__title">Об играх</h2>
+          <p class="aboutgames__description">
             В&nbsp;моей коллекции представлено 6&nbsp;игр на&nbsp;разные темы.<br>
             Игры несложные&nbsp;&mdash; в&nbsp;них может поиграть каждый.<br>
             Все игры доступны для пользования.
           </p>
         </header>
 
-                <div class="about-games__grid">
+                <div class="aboutgames__grid">
                     <a href="#game-1" class="game-card">
             <div class="game-card__image-box">
               <img src="./img/card-1.png" alt="Иллюстрация к игре Угадай число" class="game-card__image" width="378" height="300">
@@ -194,7 +194,7 @@
               <p class="minigame-card__description">
                 Игра, в&nbsp;которой при клике на&nbsp;кнопку фон страницы меняется на&nbsp;случайный.
               </p>
-              <button type="button" class="minigame-card__button">Играть!</button>
+              <button type="button" class="minigame-card__button" onclick="backgroundChange()">Играть!</button>
             </div>
             <div class="minigame-card__image-box">
               <img src="./img/card-6.png" alt="Генератор случайных цветов" class="minigame-card__image" width="600" height="500">
@@ -218,5 +218,5 @@
 <script src="math-game.js"></script>
 <script src="reverse-text.js"></script>
 <script src="rock-scissors-paper.js"></script>
-<script src="hw-8.js"></script>
+<script src="gen-random-background.js"></script>
 </html>
